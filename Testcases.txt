@@ -1,0 +1,241 @@
+Here are **10 test scenarios** covering every performance tier, extreme conditions, and real-world crop situations. Test them one by one in the sidebar.
+
+
+## Test 1 — High Performer: Brazilian Sugarcane (expect HIGH impact)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Sugarcane** |
+| Country | **Brazil** |
+| Region | **Southeast** |
+| Crop Yield | **4.50 MT/HA** |
+| Temperature | **28.0 C** |
+| Precipitation | **1800 mm** |
+| CO2 Emissions | **2.0 MT** |
+| Extreme Weather Events | **1** |
+| Irrigation Access | **85%** |
+| Pesticide | **8.0 kg/HA** |
+| Fertilizer | **180 kg/HA** |
+| Soil Health | **0.85** |
+| Adaptation Strategy | **Water Management** |
+
+**Expected:** Well above $800M — ideal tropical conditions, high yield
+
+---
+
+## Test 2 — Low Performer: Nigerian Cotton Under Stress (expect LOW impact)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Cotton** |
+| Country | **Nigeria** |
+| Region | **North** |
+| Crop Yield | **0.80 MT/HA** |
+| Temperature | **38.0 C** |
+| Precipitation | **300 mm** |
+| CO2 Emissions | **8.5 MT** |
+| Extreme Weather Events | **7** |
+| Irrigation Access | **15%** |
+| Pesticide | **1.0 kg/HA** |
+| Fertilizer | **20 kg/HA** |
+| Soil Health | **0.15** |
+| Adaptation Strategy | **No Adaptation** |
+
+**Expected:** Below $300M — extreme heat, drought, no irrigation, poor soil
+
+---
+
+## Test 3 — Indian Wheat (Punjab Breadbasket)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Wheat** |
+| Country | **India** |
+| Region | **Punjab** |
+| Crop Yield | **3.20 MT/HA** |
+| Temperature | **22.0 C** |
+| Precipitation | **650 mm** |
+| CO2 Emissions | **3.5 MT** |
+| Extreme Weather Events | **2** |
+| Irrigation Access | **78%** |
+| Pesticide | **6.5 kg/HA** |
+| Fertilizer | **140 kg/HA** |
+| Soil Health | **0.72** |
+| Adaptation Strategy | **Crop Rotation** |
+
+**Expected:** Moderate to high — Punjab is India's top wheat producer
+
+---
+
+## Test 4 — USA Corn Belt (Midwest)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Corn** |
+| Country | **USA** |
+| Region | **Midwest** |
+| Crop Yield | **4.80 MT/HA** |
+| Temperature | **20.0 C** |
+| Precipitation | **950 mm** |
+| CO2 Emissions | **5.5 MT** |
+| Extreme Weather Events | **3** |
+| Irrigation Access | **70%** |
+| Pesticide | **12.0 kg/HA** |
+| Fertilizer | **220 kg/HA** |
+| Soil Health | **0.78** |
+| Adaptation Strategy | **Organic Farming** |
+
+**Expected:** High impact — US corn belt is world's most productive
+
+---
+
+## Test 5 — Australian Barley During Drought (stress test)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Barley** |
+| Country | **Australia** |
+| Region | **Western Australia** |
+| Crop Yield | **1.10 MT/HA** |
+| Temperature | **35.0 C** |
+| Precipitation | **280 mm** |
+| CO2 Emissions | **6.0 MT** |
+| Extreme Weather Events | **6** |
+| Irrigation Access | **20%** |
+| Pesticide | **3.0 kg/HA** |
+| Fertilizer | **45 kg/HA** |
+| Soil Health | **0.28** |
+| Adaptation Strategy | **Drought-resistant Crops** |
+
+**Expected:** Low — drought conditions dominate despite adaptation strategy
+
+---
+
+## Test 6 — French Vegetables (Moderate, Good Practices)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Vegetables** |
+| Country | **France** |
+| Region | **Ile-de-France** |
+| Crop Yield | **2.60 MT/HA** |
+| Temperature | **16.0 C** |
+| Precipitation | **680 mm** |
+| CO2 Emissions | **3.2 MT** |
+| Extreme Weather Events | **1** |
+| Irrigation Access | **65%** |
+| Pesticide | **5.0 kg/HA** |
+| Fertilizer | **95 kg/HA** |
+| Soil Health | **0.68** |
+| Adaptation Strategy | **Organic Farming** |
+
+**Expected:** Moderate ($500–700M) — good European farming practices
+
+---
+
+## Test 7 — Chinese Rice (High Input, High Yield)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Rice** |
+| Country | **China** |
+| Region | **South** |
+| Crop Yield | **4.20 MT/HA** |
+| Temperature | **26.0 C** |
+| Precipitation | **1400 mm** |
+| CO2 Emissions | **7.0 MT** |
+| Extreme Weather Events | **3** |
+| Irrigation Access | **90%** |
+| Pesticide | **15.0 kg/HA** |
+| Fertilizer | **260 kg/HA** |
+| Soil Health | **0.60** |
+| Adaptation Strategy | **Water Management** |
+
+**Expected:** High — China has highest rice yields globally due to intensive farming
+
+---
+
+## Test 8 — Argentine Soybeans (Pampas)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Soybeans** |
+| Country | **Argentina** |
+| Region | **Pampas** |
+| Crop Yield | **3.00 MT/HA** |
+| Temperature | **19.0 C** |
+| Precipitation | **900 mm** |
+| CO2 Emissions | **4.0 MT** |
+| Extreme Weather Events | **2** |
+| Irrigation Access | **55%** |
+| Pesticide | **9.0 kg/HA** |
+| Fertilizer | **75 kg/HA** |
+| Soil Health | **0.74** |
+| Adaptation Strategy | **Crop Rotation** |
+
+**Expected:** Moderate to high — Pampas is world's top soybean region
+
+---
+
+## Test 9 — Average Scenario (should land near $674M baseline)
+
+| Field | Value |
+|-------|-------|
+| Crop Type | **Wheat** |
+| Country | **India** |
+| Region | **Maharashtra** |
+| Crop Yield | **2.24 MT/HA** ← dataset average |
+| Temperature | **25.0 C** |
+| Precipitation | **800 mm** |
+| CO2 Emissions | **3.5 MT** |
+| Extreme Weather Events | **2** |
+| Irrigation Access | **60%** |
+| Pesticide | **5.0 kg/HA** |
+| Fertilizer | **100 kg/HA** |
+| Soil Health | **0.50** |
+| Adaptation Strategy | **Crop Rotation** |
+
+**Expected:** Close to $674M (dataset average) — all inputs set to typical values
+
+---
+
+## Test 10 — Chat Questions to Try
+
+Instead of using the sidebar, type these in the **chat box**:
+
+```
+What is the average economic impact?
+```
+```
+What factors affect crop yield?
+```
+```
+How does temperature affect production?
+```
+```
+Which crops are in the dataset?
+```
+```
+How does the model work?
+```
+```
+How can I improve economic impact?
+```
+```
+What is the difference between high and low impact farms?
+```
+```
+Tell me about irrigation
+```
+
+---
+
+## What to Watch For
+
+| Observation | What It Tells You |
+|---|---|
+| Test 1 prediction >> Test 2 | Model correctly learns high yield + good climate = high impact |
+| Test 9 lands near $674M | Model is calibrated to the dataset average |
+| Changing only yield on Test 3 from 3.2 to 1.0 | Shows yield is the strongest single lever |
+| Changing only temperature on Test 5 from 35C to 22C | Shows temperature sensitivity |
+| Test 2 with "Drought-resistant Crops" vs "No Adaptation" | Shows adaptation strategy impact |

@@ -1,0 +1,32 @@
+# ==============================================================================
+# requirements.txt  --  Python Package Dependencies
+# ==============================================================================
+# Install all packages with:
+#     pip install -r requirements.txt
+#
+# These are the ONLY packages needed to run this project end-to-end.
+# ==============================================================================
+
+# Data manipulation -- the primary library for loading and working with tables
+pandas>=2.1.0
+
+# Numerical computing -- arrays, math operations (dependency of pandas/sklearn)
+numpy>=1.26.0
+
+# Machine learning -- preprocessing, models, metrics, cross-validation
+scikit-learn>=1.4.0
+
+# LightGBM -- gradient boosting model (best performer for tabular data)
+lightgbm>=4.3.0
+
+# MLflow -- experiment tracking; logs parameters, metrics, and models locally
+mlflow>=2.12.0
+
+# Streamlit -- turns Python scripts into interactive web applications
+streamlit>=1.35.0
+
+# Matplotlib -- primary Python plotting library
+matplotlib>=3.8.0
+
+# Seaborn -- statistical data visualisation built on top of matplotlib
+seaborn>=0.13.0
