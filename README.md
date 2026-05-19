@@ -533,6 +533,5 @@ mlflow ui
 
 ## Contact
 
-Amitha Akepati  
-Graduate Research Assistant, University of Texas at Arlington  
-Project: Crop Yield & Economic Impact Prediction
+Amitha Akepati - AI Engineer/ Data Scientist/ FDE
+https://www.linkedin.com/in/amithaake03/
